@@ -33,8 +33,8 @@
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=YOUR_USERNAME&show_icons=true" alt="Louie's GitHub stats">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact" alt="Louie's top languages">
+  <img src="https://github-stats-extended.vercel.app/api?username=Legacy0410&show_icons=true" alt="Louie's GitHub stats">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Legacy0410&layout=compact" alt="Louie's top languages">
 </p>
 
 ---
