@@ -34,7 +34,7 @@
 
 <img src="https://github-stats-extended.vercel.app/api?username=Legacy0410&theme=transparent&hide_border=true" alt="Louie's GitHub stats">
 
-<img src="https://streak-stats.demolab.com?user=Legacy0410&theme=transparent&hide_border=true" alt="Louie's GitHub streak">
+<img src="https://streak-stats.demolab.com?user=Legacy0410&theme=transparent&hide_border=true&timezone=Asia/Manila" alt="Louie's GitHub streak">
 
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Legacy0410&theme=transparent&hide_border=true&layout=compact&langs_count=6" alt="Louie's top languages">
 
